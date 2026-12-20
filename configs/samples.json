@@ -1,0 +1,794 @@
+{
+  "LUNG/TENX118": {
+    "spots": 1944,
+    "patch_rows": [
+      [
+        0,
+        1944
+      ]
+    ],
+    "barcode_sha256": "8a70b669d210827a272f85b48837297d8395e1f564d533392ce54b52d2450a15",
+    "coordinates_sha256": "52105a0d574fd915c1ad569389bd488c9486d6e06bf042cfbb56d9b6bb3e2a7f"
+  },
+  "LUNG/TENX141": {
+    "spots": 3262,
+    "patch_rows": [
+      [
+        0,
+        3262
+      ]
+    ],
+    "barcode_sha256": "437bb0826a85179b58ca09b4f746f2e7c09e151aac935af119597096c3f00ef5",
+    "coordinates_sha256": "8e75a1d972723678a864ebdfbf4e7f3cc421bad5cfeefed190572c2add63330c"
+  },
+  "HCC/NCBI642": {
+    "spots": 1941,
+    "patch_rows": [
+      [
+        0,
+        1941
+      ]
+    ],
+    "barcode_sha256": "1723ab1546211d4157918d3900e2278b27ba7b3c3135b7f56e951ca8b170c5a5",
+    "coordinates_sha256": "75e0affcc22d3b2c451917cb051d776c0cdd1664e6326bd104e35f9293cd4cd3"
+  },
+  "HCC/NCBI643": {
+    "spots": 2255,
+    "patch_rows": [
+      [
+        0,
+        2255
+      ]
+    ],
+    "barcode_sha256": "d83a8b700f6c52c1201b2ef36495b60a8d22075758fd7bd26e6d63df250473d2",
+    "coordinates_sha256": "140c55a192bc1c747f678504ba78b4483b1a8d915e6ab9f796be258d15e3b600"
+  },
+  "SKCM/TENX115": {
+    "spots": 1741,
+    "patch_rows": [
+      [
+        0,
+        1741
+      ]
+    ],
+    "barcode_sha256": "f1fa31f3aa0d55ab68b5e1ffd9716ddd891cb321a974bfe90796c48a2478f808",
+    "coordinates_sha256": "839fbc00acecab72abfd407be155dade2b836400616af196dec432b1a977665a"
+  },
+  "SKCM/TENX117": {
+    "spots": 1293,
+    "patch_rows": [
+      [
+        0,
+        1293
+      ]
+    ],
+    "barcode_sha256": "c255d4c9e7e908ffe7c66397927f5a4b6c53b3d29408e416fe95382841f1fad0",
+    "coordinates_sha256": "84d65876fd655d45b93a4ab2657e057e78f039bffc275818bb35691d9e64797e"
+  },
+  "COAD/TENX111": {
+    "spots": 5079,
+    "patch_rows": [
+      [
+        0,
+        5079
+      ]
+    ],
+    "barcode_sha256": "b67591e13a26a98081d5180b0370425b2b8edcb0994543dbd1d19f8756ce4062",
+    "coordinates_sha256": "a1dbc012ad892cb74c51592a2157ec227eecbae6c6b461b227cc174b898e4f04"
+  },
+  "COAD/TENX147": {
+    "spots": 3417,
+    "patch_rows": [
+      [
+        0,
+        3417
+      ]
+    ],
+    "barcode_sha256": "0f3695f669c035c8792313aab45ca39a52b3a02fae94f4500f42c6095f9e76df",
+    "coordinates_sha256": "44c4c6fe5286477f20e1e21a9387c6055e0da731c25208a85a95bbf7c6a8d082"
+  },
+  "COAD/TENX148": {
+    "spots": 3535,
+    "patch_rows": [
+      [
+        0,
+        3535
+      ]
+    ],
+    "barcode_sha256": "d91bbf72d62a28a31be37107c7e45975dfc10c117c035c8ce7b3eeddf6f32518",
+    "coordinates_sha256": "01c93111754f3dd1a1bde833c03889743beb3175657b50fb79d872efcef7cd50"
+  },
+  "COAD/TENX149": {
+    "spots": 3620,
+    "patch_rows": [
+      [
+        0,
+        3620
+      ]
+    ],
+    "barcode_sha256": "ee2939d2c3bf5b6de2706812f14d15771d516913f10346c599ca647483af64dc",
+    "coordinates_sha256": "ed8abe166306fd1c9d91cb54289b78d3882563d5a2a8389b0261bde56da07b20"
+  },
+  "READ/ZEN36": {
+    "spots": 1691,
+    "patch_rows": [
+      [
+        0,
+        1691
+      ]
+    ],
+    "barcode_sha256": "ade0ba05db139c67b7b2fb13a31b299261ca2b88b7d76b059c3f5efc9ffa4ae0",
+    "coordinates_sha256": "c4854e939ef5490c347c7d1a2e8bbac2589716ad6e6e19a6485eb052cdeb81cc"
+  },
+  "READ/ZEN40": {
+    "spots": 2128,
+    "patch_rows": [
+      [
+        0,
+        2128
+      ]
+    ],
+    "barcode_sha256": "c71e30448dfa7a2be0ed1ec201734b5e3bc95e4078188f8ef91637e382816dbb",
+    "coordinates_sha256": "1494052e12114bd03798ae813f48fc5f55d9bdaa94f2e18a127e6e46968e42d2"
+  },
+  "READ/ZEN48": {
+    "spots": 2385,
+    "patch_rows": [
+      [
+        0,
+        2385
+      ]
+    ],
+    "barcode_sha256": "bdb8cd2a6842ab81ea3e360e2e2fe0a1422052fddff00f2903993b31cfa2ac08",
+    "coordinates_sha256": "633d715bb4cf0eedb4327170b545b1a71d6dd11d1c3030ac3c247a558cbfa46b"
+  },
+  "READ/ZEN49": {
+    "spots": 2203,
+    "patch_rows": [
+      [
+        0,
+        2203
+      ]
+    ],
+    "barcode_sha256": "4a9d9ea70046d3d6bfd68b52c1a1c699967f60a774801e8e5392304d2453a16d",
+    "coordinates_sha256": "f20dbac961343e22911c231aed7a29a99e0eb3926f0c7f11691f64a59f9f704b"
+  },
+  "PAAD/TENX116": {
+    "spots": 2010,
+    "patch_rows": [
+      [
+        0,
+        2010
+      ]
+    ],
+    "barcode_sha256": "c0718f2cea4ebbb4b25104c7c5fbdf625db72815d007cdd0962b6fafda81a2d3",
+    "coordinates_sha256": "570b365a8f12cbb808d22b91bc96dc9996c51d43ab440d51cb39ad27e70d961b"
+  },
+  "PAAD/TENX126": {
+    "spots": 1951,
+    "patch_rows": [
+      [
+        0,
+        1951
+      ]
+    ],
+    "barcode_sha256": "3b10c0b2a8bc4ee85e8b000194c6cde522b577fcdef3c5bb7c268a117699f49c",
+    "coordinates_sha256": "42889d9b6a59d50cd7153e7ce8bad7e832c3a6648d3c0bb3e0c79fd0f66116ff"
+  },
+  "PAAD/TENX140": {
+    "spots": 3610,
+    "patch_rows": [
+      [
+        0,
+        3610
+      ]
+    ],
+    "barcode_sha256": "a66333be722f02f7a0f2c5dbfdaa7def2541663a09c948bcde582f79e8039ded",
+    "coordinates_sha256": "43e97a654df67045be2aca71e3767b36750e09fa21ddab8053230a8fd521dcb9"
+  },
+  "LYMPH_IDC/NCBI681": {
+    "spots": 4992,
+    "patch_rows": [
+      [
+        0,
+        4992
+      ]
+    ],
+    "barcode_sha256": "37739938cb9603210c4d032fdf998aecd61cc0a6fb9f7f15e8f68356a8d069b7",
+    "coordinates_sha256": "2c267299c7f23ec317d9e4514a190af00b839ece3a323dbf4b90b6a2e2e1bb84"
+  },
+  "LYMPH_IDC/NCBI682": {
+    "spots": 4988,
+    "patch_rows": [
+      [
+        0,
+        4988
+      ]
+    ],
+    "barcode_sha256": "bb4e981a88b39b8b589a2039f2f0ae3629d3d3627a940333cc97ef7c4ffa9e2e",
+    "coordinates_sha256": "efb12b8098a9e7b47b140dae3fb83c1245efcec7429f65196a2e5cff80a9e3d8"
+  },
+  "LYMPH_IDC/NCBI683": {
+    "spots": 4992,
+    "patch_rows": [
+      [
+        0,
+        4992
+      ]
+    ],
+    "barcode_sha256": "37739938cb9603210c4d032fdf998aecd61cc0a6fb9f7f15e8f68356a8d069b7",
+    "coordinates_sha256": "f066f750ffb208f56a69a37cd262fc6a1e8d218a2628fe8d8743eb0835aa8730"
+  },
+  "LYMPH_IDC/NCBI684": {
+    "spots": 4992,
+    "patch_rows": [
+      [
+        0,
+        4992
+      ]
+    ],
+    "barcode_sha256": "37739938cb9603210c4d032fdf998aecd61cc0a6fb9f7f15e8f68356a8d069b7",
+    "coordinates_sha256": "130a16819b10991a8844d1d416cb49d245f1933c5b43ee0fbfddc70d142aee92"
+  },
+  "IDC/NCBI783": {
+    "spots": 3005,
+    "patch_rows": [
+      [
+        0,
+        3005
+      ]
+    ],
+    "barcode_sha256": "48b4aac7bc64f345b0f4fcb594039420d375a711a6c6831a91898d634b82606b",
+    "coordinates_sha256": "c4c2359e61f2695b9ef8cc30037454dbdf85b082a25941a813af47293a4a3beb"
+  },
+  "IDC/NCBI785": {
+    "spots": 4010,
+    "patch_rows": [
+      [
+        0,
+        4010
+      ]
+    ],
+    "barcode_sha256": "7d7801f0b28fe0981ddc2276e301786345102dc18511618e2d07ff989fd3c77f",
+    "coordinates_sha256": "d5023c20c0128fd70bb4617440641037c13ff37b63a463000d21b77b6c6c5e13"
+  },
+  "IDC/TENX95": {
+    "spots": 7760,
+    "patch_rows": [
+      [
+        0,
+        7760
+      ]
+    ],
+    "barcode_sha256": "532a30b79555cd749ea96b2ed16f3137797e32b9736cd6762d4a2d5026fddf76",
+    "coordinates_sha256": "b84464827d592be0517802c47d263c523112d3dc6108d7843183e9b5cd2fa194"
+  },
+  "IDC/TENX99": {
+    "spots": 16512,
+    "patch_rows": [
+      [
+        0,
+        16512
+      ]
+    ],
+    "barcode_sha256": "6cbbe75c931e5586e6a7cb64cb1023ad6fa9a1ad4c08a879d26288a10a43323b",
+    "coordinates_sha256": "31d854ec0a9b0c42466d3677e1dee5b1f1f08afeb601a789642faf379098b1be"
+  },
+  "PRAD/MEND139": {
+    "spots": 3749,
+    "patch_rows": [
+      [
+        0,
+        3749
+      ]
+    ],
+    "barcode_sha256": "1e04882fd2c63b637f8eab4e914c0061780f47969552c4157272b7de54e01f71",
+    "coordinates_sha256": "b984523eba23295e97ad97c00b3c7ab7926e48b141fd028b97a5f2fbe07cbe22"
+  },
+  "PRAD/MEND140": {
+    "spots": 1935,
+    "patch_rows": [
+      [
+        0,
+        1935
+      ]
+    ],
+    "barcode_sha256": "6511906be948faa0f43df302709fc3df9bf1a52fa67c3919c058e41c913fae2e",
+    "coordinates_sha256": "164d1eeb65b12661c562f52c33a9b27b9f86f692c30691f3964a073ad3806f3c"
+  },
+  "PRAD/MEND141": {
+    "spots": 1794,
+    "patch_rows": [
+      [
+        0,
+        1794
+      ]
+    ],
+    "barcode_sha256": "7219fb752259255862f78dcb8bf197fd2796fc0bd5c5b1199926a61b47015d41",
+    "coordinates_sha256": "5cf79cffc99a9a0f690dc40d94c61bc99bca459a407414a21e3b8941d468e5ab"
+  },
+  "PRAD/MEND142": {
+    "spots": 2997,
+    "patch_rows": [
+      [
+        0,
+        2997
+      ]
+    ],
+    "barcode_sha256": "b7c99a3440f51d4a598c581abef1a02a105f4f7ca03c0b75f4cec06fc229211c",
+    "coordinates_sha256": "7cd60508204eb16ff805b3d0bb992e42bbd4124cbc0e707c43732e57a5b2fe13"
+  },
+  "PRAD/MEND143": {
+    "spots": 3816,
+    "patch_rows": [
+      [
+        0,
+        3816
+      ]
+    ],
+    "barcode_sha256": "53ea8c1c0bce87ae247a03db0915e9bf8ad30ee31ceefc56b308c727183addfa",
+    "coordinates_sha256": "29a4c24a34d38574ea6d1e69e0395c9c3d01bb37b22e5a2d05b6465774eaa70b"
+  },
+  "PRAD/MEND144": {
+    "spots": 4074,
+    "patch_rows": [
+      [
+        0,
+        4074
+      ]
+    ],
+    "barcode_sha256": "33908fcc09d6a093d2b6521089cb310726756869f4908928b537879dc783d4f4",
+    "coordinates_sha256": "18a5d9d8735512e211bc91f569016e517fdbf6c5ecaab5a0da4754ea1c52126b"
+  },
+  "PRAD/MEND145": {
+    "spots": 1418,
+    "patch_rows": [
+      [
+        0,
+        1418
+      ]
+    ],
+    "barcode_sha256": "78a55565961d1daac0a2f120faffb03772ae3785d3934e5ca284501ee2415959",
+    "coordinates_sha256": "a10360e7402251cce2bdd2516313dca7b42b7b5e741ab5f7d13035097ede8071"
+  },
+  "PRAD/MEND146": {
+    "spots": 1964,
+    "patch_rows": [
+      [
+        0,
+        1964
+      ]
+    ],
+    "barcode_sha256": "63fc4b6a6c193296e381ca2c7df36f40fbe5f1b8d239ef4de8f1b0d9152b379e",
+    "coordinates_sha256": "d0fc4365c6268da63f9fc1c4fd91c493a28a8b3608e2343ae760bc8d8ffa199b"
+  },
+  "PRAD/MEND147": {
+    "spots": 2335,
+    "patch_rows": [
+      [
+        0,
+        2335
+      ]
+    ],
+    "barcode_sha256": "a5f1ce53356fe807e3f29cc062a7829bcd61b522848c5733eb1514dd0f44e548",
+    "coordinates_sha256": "6585836adbe059147512e9c77a85784e13454b221122b62a051c323971b540e5"
+  },
+  "PRAD/MEND148": {
+    "spots": 1633,
+    "patch_rows": [
+      [
+        0,
+        1633
+      ]
+    ],
+    "barcode_sha256": "d5c294f55060354b08b7c46b7e4196048bd15216c64673803476fca75d228b75",
+    "coordinates_sha256": "2c73ca50277823affd2fa836a72974c9866952e4b11227d0007e3ecf71c233e3"
+  },
+  "PRAD/MEND149": {
+    "spots": 1851,
+    "patch_rows": [
+      [
+        0,
+        1851
+      ]
+    ],
+    "barcode_sha256": "d4477fa1d59581ee2e89f5fca278760fdba4dddb3369a0fa5f6f78e9390201a9",
+    "coordinates_sha256": "023e5183f5f464824f8885c70b8a2fe9e80012d31e3453df5f90b24f7d83ec17"
+  },
+  "PRAD/MEND150": {
+    "spots": 1751,
+    "patch_rows": [
+      [
+        0,
+        1751
+      ]
+    ],
+    "barcode_sha256": "5c1b32b58f9f4069cff58b131311dc0300cf289f6b0f614d3a718fea4fc68615",
+    "coordinates_sha256": "e569f487cca604e51007d772ec439ce37607d9f72fcae07dbb03ae33ec135953"
+  },
+  "PRAD/MEND151": {
+    "spots": 2600,
+    "patch_rows": [
+      [
+        0,
+        2600
+      ]
+    ],
+    "barcode_sha256": "83a462c02903b283f5cc85d66448be521178da786b6e7be7daaadb97bddc6d12",
+    "coordinates_sha256": "30731917a396771eb1b31b4b6c26c0c2f075dcff024e3b4a8782635dbaecfe6f"
+  },
+  "PRAD/MEND152": {
+    "spots": 3082,
+    "patch_rows": [
+      [
+        0,
+        3082
+      ]
+    ],
+    "barcode_sha256": "9434858dae661909b8cd0f1a11b6a31ec5906a59aaaa1a70b402faac75a9086d",
+    "coordinates_sha256": "a37f545f252f49f5bc632c9e74dbef6932211d37fae6125f32183a254a417482"
+  },
+  "PRAD/MEND153": {
+    "spots": 1820,
+    "patch_rows": [
+      [
+        0,
+        1820
+      ]
+    ],
+    "barcode_sha256": "033612329c5fbdeb674257617d7bdcd9be88dfc93e8c9c570afee561623cd8b4",
+    "coordinates_sha256": "39ba7ed34fd0814e1167ecfe9f3625f85298964dc13c1210bf5eb12df3fb6303"
+  },
+  "PRAD/MEND154": {
+    "spots": 2736,
+    "patch_rows": [
+      [
+        0,
+        2736
+      ]
+    ],
+    "barcode_sha256": "5e776551f1fc8a9bf5de0732e1343f166bbd4c9bcffe69fd7aa23ba47732e4a0",
+    "coordinates_sha256": "f9491c462ddfa551e85cc863e1fb777476934d427e371efff32bec8b8a3d7c92"
+  },
+  "PRAD/MEND156": {
+    "spots": 3554,
+    "patch_rows": [
+      [
+        0,
+        3554
+      ]
+    ],
+    "barcode_sha256": "de3809a4c8241bb0033fb6f8be5d9882f707261bfaf8062ac725666dffca919b",
+    "coordinates_sha256": "3b4c7a5cf50b7ffcec68e8058029ee71d9b199f7f8245671a49fa023ab5da7e8"
+  },
+  "PRAD/MEND157": {
+    "spots": 3190,
+    "patch_rows": [
+      [
+        0,
+        3190
+      ]
+    ],
+    "barcode_sha256": "da2d6d61be574663c997b2658d69036e9bdcebbd24d86f7e121c1fa7056457c8",
+    "coordinates_sha256": "0a83932958483bd86357dbd73dae61e0908e303fc4e0fb582fcd6f0c2845ce11"
+  },
+  "PRAD/MEND158": {
+    "spots": 3092,
+    "patch_rows": [
+      [
+        0,
+        3092
+      ]
+    ],
+    "barcode_sha256": "a596757a659d6f39511b1de23d110ae7de7660cd983de6b34d27c64ef127e6be",
+    "coordinates_sha256": "f2a6dc09527a4d7aaa79b8a99a3a548f58d9d341909eabc3759a64cfd01254ad"
+  },
+  "PRAD/MEND159": {
+    "spots": 3856,
+    "patch_rows": [
+      [
+        0,
+        3856
+      ]
+    ],
+    "barcode_sha256": "22a8f1fb854b66e8257305efd64c7f8395a6ff75e36b3fcf0f7933204574b856",
+    "coordinates_sha256": "5b069aa4d91c4296354779dbd0c14fc35fa40170d1e94ddcc9ffb7df0fa78c98"
+  },
+  "PRAD/MEND160": {
+    "spots": 4079,
+    "patch_rows": [
+      [
+        0,
+        4079
+      ]
+    ],
+    "barcode_sha256": "ce9067f4c2a52c62874fc7695c16869cd98cd1a9d1b420236087479c0ba3669d",
+    "coordinates_sha256": "a0b365fc73fa23155da6e53c71db97e274d4e6950f64a6773a14bdf258492a89"
+  },
+  "PRAD/MEND161": {
+    "spots": 2775,
+    "patch_rows": [
+      [
+        0,
+        2775
+      ]
+    ],
+    "barcode_sha256": "fc8325bcfdef032348cc6891b207a1bad52549a82eedd5c40343e7cbacd118cb",
+    "coordinates_sha256": "f5e2618b3e009d83697e2c7bbb22c1d66ba0927e46ada40ce740bcac1a197e9b"
+  },
+  "PRAD/MEND162": {
+    "spots": 2609,
+    "patch_rows": [
+      [
+        0,
+        2609
+      ]
+    ],
+    "barcode_sha256": "f8ec5e77c339b6d3e665bc1c1a2835fa0f91aa388a194a8110e3846d0033f383",
+    "coordinates_sha256": "55db368308b6407c6c641b65b3772f2af5b0d5aefda068277229240dfe2f597c"
+  },
+  "CCRCC/INT1": {
+    "spots": 1084,
+    "patch_rows": [
+      [
+        0,
+        1084
+      ]
+    ],
+    "barcode_sha256": "0101d4b81ac44e9b6ad9f496447f8f2ab255996867d288b63bf5c9cb44e0f60c",
+    "coordinates_sha256": "c9a559232d8da03fde003aa819a63586784c51cc8f3efa1f54e60fc1b09a1808"
+  },
+  "CCRCC/INT10": {
+    "spots": 1983,
+    "patch_rows": [
+      [
+        0,
+        1983
+      ]
+    ],
+    "barcode_sha256": "12735e95046c7e8b766ae0ea9728a15f0f1c78e36a97431437d16063685c527f",
+    "coordinates_sha256": "3a706fef153a0780768932c95e3251e7a741ac66e7f653dbcbda992ece56ce42"
+  },
+  "CCRCC/INT11": {
+    "spots": 1439,
+    "patch_rows": [
+      [
+        0,
+        1439
+      ]
+    ],
+    "barcode_sha256": "f2b2a1b0d43bd017150a4d73f89df71c3f2902496d84f2957dc056d1a3beca57",
+    "coordinates_sha256": "e6fc25dbd9907086b003d381f0fd2f53385d8463d9e331268ddb9840d8104d5f"
+  },
+  "CCRCC/INT12": {
+    "spots": 1451,
+    "patch_rows": [
+      [
+        0,
+        1451
+      ]
+    ],
+    "barcode_sha256": "99d9d862ae5aa5ab25404244c0b379c58a8776ec9380d73c00d10ecf02907950",
+    "coordinates_sha256": "d6b99fb544432e5446fbf22932777a17b888267f187655c6d5c1746780066142"
+  },
+  "CCRCC/INT13": {
+    "spots": 4359,
+    "patch_rows": [
+      [
+        0,
+        4359
+      ]
+    ],
+    "barcode_sha256": "6c2cb40f5242567e1269c85ed60ec272541e8f12ad22e931c49ce2e70a05fbad",
+    "coordinates_sha256": "31411b89aae8cbb8a23569fe19bceb9ff393cffd9cd6a1239b548f4ebe616488"
+  },
+  "CCRCC/INT14": {
+    "spots": 4562,
+    "patch_rows": [
+      [
+        0,
+        4562
+      ]
+    ],
+    "barcode_sha256": "a60c66c53077cb83a47793ca5e1c53a59485e7a159ef3ddf4d419a3624d627e3",
+    "coordinates_sha256": "1e9af85158ab2ce1c4ea158d7499c77949a43a215c2cc717525a1035a78b43d6"
+  },
+  "CCRCC/INT15": {
+    "spots": 4940,
+    "patch_rows": [
+      [
+        0,
+        4940
+      ]
+    ],
+    "barcode_sha256": "c3d8cf71664e6907b06aa057351554cc99d2075ada89fd5e9fc1e1fbb7f5d31b",
+    "coordinates_sha256": "8cda1094620c774f5f63e70ca654c5a1d9b0f691c68e2c7a76e79b165a33c336"
+  },
+  "CCRCC/INT16": {
+    "spots": 3206,
+    "patch_rows": [
+      [
+        0,
+        3206
+      ]
+    ],
+    "barcode_sha256": "d4dbc9decf694616b7d6b74448d01b41e983beda7cb820a1339121c049ca6ddf",
+    "coordinates_sha256": "f344408f954d836a3cdce47f61e41ab3396622ef20cc5022b7247d6fd2680179"
+  },
+  "CCRCC/INT17": {
+    "spots": 3585,
+    "patch_rows": [
+      [
+        0,
+        3585
+      ]
+    ],
+    "barcode_sha256": "6d3413bd438ca0568904b70192622ca8b0d0b7e6fc056fcf05e618fbb8b032a0",
+    "coordinates_sha256": "fb6304537e5be88136f7b8de917a0a34358e06a4da3c7781f7d6bc578dd7334f"
+  },
+  "CCRCC/INT18": {
+    "spots": 4915,
+    "patch_rows": [
+      [
+        0,
+        4915
+      ]
+    ],
+    "barcode_sha256": "35c12d7a0726457af3c5a52a59dac56faf10142eeab006798e3c21c4338efde6",
+    "coordinates_sha256": "7e6b5ab772241bbea0fe6a0ba5830346b6300c5d4ec93b816fd820e617e9867e"
+  },
+  "CCRCC/INT19": {
+    "spots": 4948,
+    "patch_rows": [
+      [
+        0,
+        4948
+      ]
+    ],
+    "barcode_sha256": "18df0180b9fbbd9ddee2f9d8de8ca7344875e417a23dbc2e617b1c53fba53a86",
+    "coordinates_sha256": "c5e7f8933ab57c11d030286bd2b3c1461552e9661a10f1a5fa94956c20024383"
+  },
+  "CCRCC/INT2": {
+    "spots": 2580,
+    "patch_rows": [
+      [
+        0,
+        2580
+      ]
+    ],
+    "barcode_sha256": "d28dd70a79fb5ef28b8fa860ca72c50c71668eee50a00769385367fe4ad48ddb",
+    "coordinates_sha256": "89a173e1107d527f2b9387b917c52e8e1ca178f2290f00cec34f471aaaa92046"
+  },
+  "CCRCC/INT20": {
+    "spots": 4860,
+    "patch_rows": [
+      [
+        0,
+        4860
+      ]
+    ],
+    "barcode_sha256": "00a69fac88300ec49da1c287f2f00bea4b7138b4dcdfc8bd53250ba1afbdcb2a",
+    "coordinates_sha256": "329e4efaa01a60f49d8f5d9807e483fbf454736a8b83bac0c22775caeb0f7e5d"
+  },
+  "CCRCC/INT21": {
+    "spots": 4975,
+    "patch_rows": [
+      [
+        0,
+        4975
+      ]
+    ],
+    "barcode_sha256": "8819d094656fdfd09d4c2201228bae360f7997a8097a5a64ec9856d2b4e546e5",
+    "coordinates_sha256": "cf5566226ed8a7f252e5719279b003f88cc91c992aa49a31911979b0c605e767"
+  },
+  "CCRCC/INT22": {
+    "spots": 3829,
+    "patch_rows": [
+      [
+        0,
+        3829
+      ]
+    ],
+    "barcode_sha256": "0d055afa29f35a8b7a24345d90b4117ee2de158b19bf098552567fb3153f6958",
+    "coordinates_sha256": "3b6fae8f3bfaea1cb92b5730d72ed355ecc7d804b420697a6c4b6bc6015a538a"
+  },
+  "CCRCC/INT23": {
+    "spots": 4755,
+    "patch_rows": [
+      [
+        0,
+        4755
+      ]
+    ],
+    "barcode_sha256": "e68ba0de8fed67d0227d6c12f2a120c88564ce4497a79da4877e6c6f74b91780",
+    "coordinates_sha256": "4d4074a523fe96a5be84514ad56f0fca9318033a8f0732af690da3ab404d71a3"
+  },
+  "CCRCC/INT24": {
+    "spots": 4510,
+    "patch_rows": [
+      [
+        0,
+        4510
+      ]
+    ],
+    "barcode_sha256": "399927ff92e9dcf57176738dd0040de12b1e6175f2a3f60780b8bdc32d83266f",
+    "coordinates_sha256": "6b5f3bb1d6efb262cb65655913d60741afe55181651ea0e379d49c237b4f0658"
+  },
+  "CCRCC/INT3": {
+    "spots": 2007,
+    "patch_rows": [
+      [
+        0,
+        2007
+      ]
+    ],
+    "barcode_sha256": "163f70a2e3bb5e1375c51b175c91696fbf4973f3c502155eb04b4ed3f763be7d",
+    "coordinates_sha256": "2843d6e93f9b2274dfb12ee61f77d549be2785a18065ae403b75e14a74962e5d"
+  },
+  "CCRCC/INT4": {
+    "spots": 1349,
+    "patch_rows": [
+      [
+        0,
+        1349
+      ]
+    ],
+    "barcode_sha256": "25a9395c71afb9239940c6c4f90e46d385bcf47abc86ed7e0a41393123ab4661",
+    "coordinates_sha256": "bda61c4e3566e4f7003564c5c277c2fadf0c7fe15b081e551b817bd717061507"
+  },
+  "CCRCC/INT5": {
+    "spots": 1186,
+    "patch_rows": [
+      [
+        0,
+        1186
+      ]
+    ],
+    "barcode_sha256": "88c2857eaf212c5707b8dd60d4e71b0af9771444ef7597246e270316af5c041a",
+    "coordinates_sha256": "0091877d0c669aac91c04dcb8596992dca3fd35de0ef96d4213c26f8ceca25fc"
+  },
+  "CCRCC/INT6": {
+    "spots": 1678,
+    "patch_rows": [
+      [
+        0,
+        1678
+      ]
+    ],
+    "barcode_sha256": "b9c8124aed9b03ede05251ea949dbf20b134e0468083bdd77d26dc5c0574e6b5",
+    "coordinates_sha256": "1b111bedfd74452779a4de3190412920a285ce94a7125bcb0ec0fbffdf8bdf91"
+  },
+  "CCRCC/INT7": {
+    "spots": 2374,
+    "patch_rows": [
+      [
+        0,
+        2374
+      ]
+    ],
+    "barcode_sha256": "cb2e6fff03696ff09062ae8c1b91fa62de6330aa8875043527e63b7660ae7ebd",
+    "coordinates_sha256": "4d6351561b4c05480a7b0075e6ef4e6c4cb31b84ea7629b8b9be577760ee2050"
+  },
+  "CCRCC/INT8": {
+    "spots": 1949,
+    "patch_rows": [
+      [
+        0,
+        1949
+      ]
+    ],
+    "barcode_sha256": "73e30004bf13d97d48fbee729848cfb02eaeb3e7586731f7ea24293a64ee9077",
+    "coordinates_sha256": "979adb8b983903a32f32131918a3fdc977df0552c8b90864f9a9ae181727d1ba"
+  },
+  "CCRCC/INT9": {
+    "spots": 1696,
+    "patch_rows": [
+      [
+        0,
+        1696
+      ]
+    ],
+    "barcode_sha256": "cf167d7f5419a8015801c5267f62f3d9de703f434cd35cff5106094718075529",
+    "coordinates_sha256": "8bee93e8f7f07838b29755f9fb895f817d10167f0182bae9cc05ad2fd54a483b"
+  }
+}

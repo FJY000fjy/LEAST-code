@@ -1,0 +1,33 @@
+{
+  "data": {
+    "expression_root": "${ST_DATA_ROOT}",
+    "feature_root": "${ST_FEATURE_ROOT}",
+    "feature_encoder": "uni_v1_official",
+    "genes_file": "var_50genes.json"
+  },
+  "model": {
+    "input_dim": 1024,
+    "hidden_dim": 256,
+    "dropout": 0.3,
+    "graph_neighbors": 24,
+    "graph_radius": 3.0,
+    "train_neighbor_count": 6,
+    "coarse_neighbors": 128,
+    "coarse_radius": 8.0,
+    "attention_dim": 64
+  },
+  "train": {
+    "seed": 1,
+    "epochs": 100,
+    "batch_size": 1024,
+    "eval_batch_size": 2048,
+    "learning_rate": 0.001,
+    "weight_decay": 1.0,
+    "clip_norm": 1.0,
+    "precision": "bf16",
+    "device": "cuda:0",
+    "cpu_threads": 2,
+    "input_dropout": 0.7,
+    "pcc_weight": 8.0
+  }
+}

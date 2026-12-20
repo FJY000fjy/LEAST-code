@@ -1,0 +1,1348 @@
+{
+  "rounds": [
+    {
+      "round": 0,
+      "active_folds": [
+        {
+          "dataset": "LUNG",
+          "index": 0,
+          "train": [
+            "TENX118"
+          ],
+          "validation": [
+            "TENX141"
+          ]
+        },
+        {
+          "dataset": "HCC",
+          "index": 0,
+          "train": [
+            "NCBI642"
+          ],
+          "validation": [
+            "NCBI643"
+          ]
+        },
+        {
+          "dataset": "SKCM",
+          "index": 0,
+          "train": [
+            "TENX115"
+          ],
+          "validation": [
+            "TENX117"
+          ]
+        },
+        {
+          "dataset": "COAD",
+          "index": 0,
+          "train": [
+            "TENX111"
+          ],
+          "validation": [
+            "TENX149",
+            "TENX148",
+            "TENX147"
+          ]
+        },
+        {
+          "dataset": "READ",
+          "index": 0,
+          "train": [
+            "ZEN40",
+            "ZEN36"
+          ],
+          "validation": [
+            "ZEN49",
+            "ZEN48"
+          ]
+        },
+        {
+          "dataset": "PAAD",
+          "index": 0,
+          "train": [
+            "TENX140",
+            "TENX126"
+          ],
+          "validation": [
+            "TENX116"
+          ]
+        },
+        {
+          "dataset": "LYMPH_IDC",
+          "index": 0,
+          "train": [
+            "NCBI683",
+            "NCBI682",
+            "NCBI681"
+          ],
+          "validation": [
+            "NCBI684"
+          ]
+        },
+        {
+          "dataset": "IDC",
+          "index": 0,
+          "train": [
+            "TENX95",
+            "NCBI785",
+            "NCBI783"
+          ],
+          "validation": [
+            "TENX99"
+          ]
+        },
+        {
+          "dataset": "PRAD",
+          "index": 0,
+          "train": [
+            "MEND153",
+            "MEND152",
+            "MEND151",
+            "MEND150",
+            "MEND149",
+            "MEND148",
+            "MEND147",
+            "MEND146",
+            "MEND145",
+            "MEND144",
+            "MEND143",
+            "MEND142",
+            "MEND141",
+            "MEND140",
+            "MEND139"
+          ],
+          "validation": [
+            "MEND162",
+            "MEND161",
+            "MEND160",
+            "MEND159",
+            "MEND158",
+            "MEND157",
+            "MEND156",
+            "MEND154"
+          ]
+        },
+        {
+          "dataset": "CCRCC",
+          "index": 0,
+          "train": [
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9",
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23",
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2",
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20",
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ],
+          "validation": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT1",
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19",
+        "CCRCC/INT2",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22",
+        "CCRCC/INT23",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "HCC/NCBI642",
+        "IDC/NCBI783",
+        "IDC/NCBI785",
+        "IDC/TENX95",
+        "LUNG/TENX118",
+        "LYMPH_IDC/NCBI681",
+        "LYMPH_IDC/NCBI682",
+        "LYMPH_IDC/NCBI683",
+        "PAAD/TENX126",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "SKCM/TENX115"
+      ],
+      "validation": [
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT24",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI643",
+        "IDC/TENX99",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX117"
+      ],
+      "excluded_aliases": []
+    },
+    {
+      "round": 1,
+      "active_folds": [
+        {
+          "dataset": "LUNG",
+          "index": 1,
+          "train": [
+            "TENX141"
+          ],
+          "validation": [
+            "TENX118"
+          ]
+        },
+        {
+          "dataset": "HCC",
+          "index": 1,
+          "train": [
+            "NCBI643"
+          ],
+          "validation": [
+            "NCBI642"
+          ]
+        },
+        {
+          "dataset": "SKCM",
+          "index": 1,
+          "train": [
+            "TENX117"
+          ],
+          "validation": [
+            "TENX115"
+          ]
+        },
+        {
+          "dataset": "COAD",
+          "index": 1,
+          "train": [
+            "TENX149",
+            "TENX148",
+            "TENX147"
+          ],
+          "validation": [
+            "TENX111"
+          ]
+        },
+        {
+          "dataset": "READ",
+          "index": 1,
+          "train": [
+            "ZEN49",
+            "ZEN48"
+          ],
+          "validation": [
+            "ZEN40",
+            "ZEN36"
+          ]
+        },
+        {
+          "dataset": "PAAD",
+          "index": 1,
+          "train": [
+            "TENX116",
+            "TENX126"
+          ],
+          "validation": [
+            "TENX140"
+          ]
+        },
+        {
+          "dataset": "LYMPH_IDC",
+          "index": 1,
+          "train": [
+            "NCBI684",
+            "NCBI682",
+            "NCBI681"
+          ],
+          "validation": [
+            "NCBI683"
+          ]
+        },
+        {
+          "dataset": "IDC",
+          "index": 1,
+          "train": [
+            "TENX99",
+            "NCBI785",
+            "NCBI783"
+          ],
+          "validation": [
+            "TENX95"
+          ]
+        },
+        {
+          "dataset": "PRAD",
+          "index": 1,
+          "train": [
+            "MEND162",
+            "MEND161",
+            "MEND160",
+            "MEND159",
+            "MEND158",
+            "MEND157",
+            "MEND156",
+            "MEND154"
+          ],
+          "validation": [
+            "MEND153",
+            "MEND152",
+            "MEND151",
+            "MEND150",
+            "MEND149",
+            "MEND148",
+            "MEND147",
+            "MEND146",
+            "MEND145",
+            "MEND144",
+            "MEND143",
+            "MEND142",
+            "MEND141",
+            "MEND140",
+            "MEND139"
+          ]
+        },
+        {
+          "dataset": "CCRCC",
+          "index": 1,
+          "train": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13",
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23",
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2",
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20",
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ],
+          "validation": [
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT1",
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19",
+        "CCRCC/INT2",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22",
+        "CCRCC/INT23",
+        "CCRCC/INT24",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI643",
+        "IDC/NCBI783",
+        "IDC/NCBI785",
+        "IDC/TENX99",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI681",
+        "LYMPH_IDC/NCBI682",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PAAD/TENX126",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX117"
+      ],
+      "validation": [
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "HCC/NCBI642",
+        "IDC/TENX95",
+        "LUNG/TENX118",
+        "LYMPH_IDC/NCBI683",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "SKCM/TENX115"
+      ],
+      "excluded_aliases": []
+    },
+    {
+      "round": 2,
+      "active_folds": [
+        {
+          "dataset": "PAAD",
+          "index": 2,
+          "train": [
+            "TENX116",
+            "TENX140"
+          ],
+          "validation": [
+            "TENX126"
+          ]
+        },
+        {
+          "dataset": "LYMPH_IDC",
+          "index": 2,
+          "train": [
+            "NCBI684",
+            "NCBI683",
+            "NCBI681"
+          ],
+          "validation": [
+            "NCBI682"
+          ]
+        },
+        {
+          "dataset": "IDC",
+          "index": 2,
+          "train": [
+            "TENX99",
+            "TENX95",
+            "NCBI783"
+          ],
+          "validation": [
+            "NCBI785"
+          ]
+        },
+        {
+          "dataset": "CCRCC",
+          "index": 2,
+          "train": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13",
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9",
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2",
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20",
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ],
+          "validation": [
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT1",
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19",
+        "CCRCC/INT2",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22",
+        "CCRCC/INT24",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI642",
+        "HCC/NCBI643",
+        "IDC/NCBI783",
+        "IDC/TENX95",
+        "IDC/TENX99",
+        "LUNG/TENX118",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI681",
+        "LYMPH_IDC/NCBI683",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX115",
+        "SKCM/TENX117"
+      ],
+      "validation": [
+        "CCRCC/INT23",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "IDC/NCBI785",
+        "LYMPH_IDC/NCBI682",
+        "PAAD/TENX126"
+      ],
+      "excluded_aliases": []
+    },
+    {
+      "round": 3,
+      "active_folds": [
+        {
+          "dataset": "LYMPH_IDC",
+          "index": 3,
+          "train": [
+            "NCBI684",
+            "NCBI683",
+            "NCBI682"
+          ],
+          "validation": [
+            "NCBI681"
+          ]
+        },
+        {
+          "dataset": "IDC",
+          "index": 3,
+          "train": [
+            "TENX99",
+            "TENX95",
+            "NCBI785"
+          ],
+          "validation": [
+            "NCBI783"
+          ]
+        },
+        {
+          "dataset": "CCRCC",
+          "index": 3,
+          "train": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13",
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9",
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23",
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20",
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ],
+          "validation": [
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT1",
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22",
+        "CCRCC/INT23",
+        "CCRCC/INT24",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI642",
+        "HCC/NCBI643",
+        "IDC/NCBI785",
+        "IDC/TENX95",
+        "IDC/TENX99",
+        "LUNG/TENX118",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI682",
+        "LYMPH_IDC/NCBI683",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PAAD/TENX126",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX115",
+        "SKCM/TENX117"
+      ],
+      "validation": [
+        "CCRCC/INT2",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "IDC/NCBI783",
+        "LYMPH_IDC/NCBI681"
+      ],
+      "excluded_aliases": []
+    },
+    {
+      "round": 4,
+      "active_folds": [
+        {
+          "dataset": "CCRCC",
+          "index": 4,
+          "train": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13",
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9",
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23",
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2",
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ],
+          "validation": [
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19",
+        "CCRCC/INT2",
+        "CCRCC/INT23",
+        "CCRCC/INT24",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI642",
+        "HCC/NCBI643",
+        "IDC/NCBI783",
+        "IDC/NCBI785",
+        "IDC/TENX95",
+        "IDC/TENX99",
+        "LUNG/TENX118",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI681",
+        "LYMPH_IDC/NCBI682",
+        "LYMPH_IDC/NCBI683",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PAAD/TENX126",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX115",
+        "SKCM/TENX117"
+      ],
+      "validation": [
+        "CCRCC/INT1",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22"
+      ],
+      "excluded_aliases": []
+    },
+    {
+      "round": 5,
+      "active_folds": [
+        {
+          "dataset": "CCRCC",
+          "index": 5,
+          "train": [
+            "INT24",
+            "INT15",
+            "INT14",
+            "INT13",
+            "INT12",
+            "INT11",
+            "INT10",
+            "INT9",
+            "INT8",
+            "INT7",
+            "INT6",
+            "INT23",
+            "INT5",
+            "INT4",
+            "INT3",
+            "INT2",
+            "INT1",
+            "INT22",
+            "INT21",
+            "INT20"
+          ],
+          "validation": [
+            "INT19",
+            "INT18",
+            "INT17",
+            "INT16"
+          ]
+        }
+      ],
+      "train": [
+        "CCRCC/INT1",
+        "CCRCC/INT10",
+        "CCRCC/INT11",
+        "CCRCC/INT12",
+        "CCRCC/INT13",
+        "CCRCC/INT14",
+        "CCRCC/INT15",
+        "CCRCC/INT2",
+        "CCRCC/INT20",
+        "CCRCC/INT21",
+        "CCRCC/INT22",
+        "CCRCC/INT23",
+        "CCRCC/INT24",
+        "CCRCC/INT3",
+        "CCRCC/INT4",
+        "CCRCC/INT5",
+        "CCRCC/INT6",
+        "CCRCC/INT7",
+        "CCRCC/INT8",
+        "CCRCC/INT9",
+        "COAD/TENX111",
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149",
+        "HCC/NCBI642",
+        "HCC/NCBI643",
+        "IDC/NCBI783",
+        "IDC/NCBI785",
+        "IDC/TENX95",
+        "IDC/TENX99",
+        "LUNG/TENX118",
+        "LUNG/TENX141",
+        "LYMPH_IDC/NCBI681",
+        "LYMPH_IDC/NCBI682",
+        "LYMPH_IDC/NCBI683",
+        "LYMPH_IDC/NCBI684",
+        "PAAD/TENX116",
+        "PAAD/TENX126",
+        "PAAD/TENX140",
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153",
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162",
+        "READ/ZEN36",
+        "READ/ZEN40",
+        "READ/ZEN48",
+        "READ/ZEN49",
+        "SKCM/TENX115",
+        "SKCM/TENX117"
+      ],
+      "validation": [
+        "CCRCC/INT16",
+        "CCRCC/INT17",
+        "CCRCC/INT18",
+        "CCRCC/INT19"
+      ],
+      "excluded_aliases": []
+    }
+  ],
+  "coverage": {
+    "datasets": 10,
+    "original_folds": 29,
+    "validation_slides": 72
+  },
+  "patient_metadata_source": "https://raw.githubusercontent.com/mahmoodlab/HEST/main/assets/HEST_v1_1_0.csv",
+  "patient_metadata_sha256": "61367f7991591550672cd214aa9d70263a65aff751a722ccb513dcab439110c5",
+  "known_patient_groups": [
+    {
+      "study": "Preview Data: FFPE Human Lung Cancer with Xenium Multimodal Cell Segmentation",
+      "patient": "patient2",
+      "slides": [
+        "LUNG/TENX118"
+      ]
+    },
+    {
+      "study": "FFPE Human Lung Cancer Data with Human Immuno-Oncology Profiling Panel and Custom Add-on",
+      "patient": "patient1",
+      "slides": [
+        "LUNG/TENX141"
+      ]
+    },
+    {
+      "study": "https://www.biorxiv.org/content/10.1101/2022.11.09.515839v1.full",
+      "patient": "patientb",
+      "slides": [
+        "HCC/NCBI642"
+      ]
+    },
+    {
+      "study": "https://www.biorxiv.org/content/10.1101/2022.11.09.515839v1.full",
+      "patient": "patienta",
+      "slides": [
+        "HCC/NCBI643"
+      ]
+    },
+    {
+      "study": "Human Skin Preview Data (Xenium Human Skin Gene Expression Panel)",
+      "patient": "patient2",
+      "slides": [
+        "SKCM/TENX115"
+      ]
+    },
+    {
+      "study": "Human Skin Preview Data (Xenium Human Skin Gene Expression Panel with Custom Add-On)",
+      "patient": "patient1",
+      "slides": [
+        "SKCM/TENX117"
+      ]
+    },
+    {
+      "study": "https://www.biorxiv.org/content/10.1101/2024.06.04.597233v1.full",
+      "patient": "patient1",
+      "slides": [
+        "COAD/TENX147",
+        "COAD/TENX148",
+        "COAD/TENX149"
+      ]
+    },
+    {
+      "study": "https://www.biorxiv.org/content/10.1101/2023.01.23.525135v2",
+      "patient": "patient7",
+      "slides": [
+        "READ/ZEN36",
+        "READ/ZEN40"
+      ]
+    },
+    {
+      "study": "https://www.biorxiv.org/content/10.1101/2023.01.23.525135v2",
+      "patient": "patient1",
+      "slides": [
+        "READ/ZEN48",
+        "READ/ZEN49"
+      ]
+    },
+    {
+      "study": "Pancreatic Cancer with Xenium Human Multi-Tissue and Cancer Panel",
+      "patient": "patient2",
+      "slides": [
+        "PAAD/TENX116"
+      ]
+    },
+    {
+      "study": "FFPE Human Pancreas with Xenium Multimodal Cell Segmentation",
+      "patient": "patient1",
+      "slides": [
+        "PAAD/TENX126"
+      ]
+    },
+    {
+      "study": "FFPE Human Pancreatic Ductal Adenocarcinoma Data with Human Immuno-Oncology Profiling Panel",
+      "patient": "patient3",
+      "slides": [
+        "PAAD/TENX140"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-022-34581-2",
+      "patient": "patient8",
+      "slides": [
+        "LYMPH_IDC/NCBI681"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-022-34581-2",
+      "patient": "patient7",
+      "slides": [
+        "LYMPH_IDC/NCBI682"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-022-34581-2",
+      "patient": "patient6",
+      "slides": [
+        "LYMPH_IDC/NCBI683"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-022-34581-2",
+      "patient": "patient3",
+      "slides": [
+        "LYMPH_IDC/NCBI684"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-023-43458-x",
+      "patient": "patient5",
+      "slides": [
+        "IDC/NCBI783"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41467-023-43458-x",
+      "patient": "patient4",
+      "slides": [
+        "IDC/NCBI785"
+      ]
+    },
+    {
+      "study": "FFPE Human Breast with Pre-designed Panel",
+      "patient": "patient2",
+      "slides": [
+        "IDC/TENX95"
+      ]
+    },
+    {
+      "study": "FFPE Human Breast using the Entire Sample Area",
+      "patient": "patient1",
+      "slides": [
+        "IDC/TENX99"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41586-022-05023-2",
+      "patient": "patient2",
+      "slides": [
+        "PRAD/MEND139",
+        "PRAD/MEND140",
+        "PRAD/MEND141",
+        "PRAD/MEND142",
+        "PRAD/MEND143",
+        "PRAD/MEND144",
+        "PRAD/MEND145",
+        "PRAD/MEND146",
+        "PRAD/MEND147",
+        "PRAD/MEND148",
+        "PRAD/MEND149",
+        "PRAD/MEND150",
+        "PRAD/MEND151",
+        "PRAD/MEND152",
+        "PRAD/MEND153"
+      ]
+    },
+    {
+      "study": "https://www.nature.com/articles/s41586-022-05023-2",
+      "patient": "patient1",
+      "slides": [
+        "PRAD/MEND154",
+        "PRAD/MEND156",
+        "PRAD/MEND157",
+        "PRAD/MEND158",
+        "PRAD/MEND159",
+        "PRAD/MEND160",
+        "PRAD/MEND161",
+        "PRAD/MEND162"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient24",
+      "slides": [
+        "CCRCC/INT1"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient15",
+      "slides": [
+        "CCRCC/INT10"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient14",
+      "slides": [
+        "CCRCC/INT11"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient13",
+      "slides": [
+        "CCRCC/INT12"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient12",
+      "slides": [
+        "CCRCC/INT13"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient11",
+      "slides": [
+        "CCRCC/INT14"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient10",
+      "slides": [
+        "CCRCC/INT15"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient9",
+      "slides": [
+        "CCRCC/INT16"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient8",
+      "slides": [
+        "CCRCC/INT17"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient7",
+      "slides": [
+        "CCRCC/INT18"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient6",
+      "slides": [
+        "CCRCC/INT19"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient23",
+      "slides": [
+        "CCRCC/INT2"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient5",
+      "slides": [
+        "CCRCC/INT20"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient4",
+      "slides": [
+        "CCRCC/INT21"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient3",
+      "slides": [
+        "CCRCC/INT22"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient2",
+      "slides": [
+        "CCRCC/INT23"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient1",
+      "slides": [
+        "CCRCC/INT24"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient22",
+      "slides": [
+        "CCRCC/INT3"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient21",
+      "slides": [
+        "CCRCC/INT4"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient20",
+      "slides": [
+        "CCRCC/INT5"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient19",
+      "slides": [
+        "CCRCC/INT6"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient18",
+      "slides": [
+        "CCRCC/INT7"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient17",
+      "slides": [
+        "CCRCC/INT8"
+      ]
+    },
+    {
+      "study": "https://pubmed.ncbi.nlm.nih.gov/35231421/",
+      "patient": "patient16",
+      "slides": [
+        "CCRCC/INT9"
+      ]
+    }
+  ],
+  "unknown_patient_slides": [
+    "COAD/TENX111"
+  ],
+  "cross_dataset_known_patient_groups": [],
+  "note": "Study-scoped patient metadata and exact-feature duplicates audited. One missing patient ID remains a provenance limitation, not proof of independence. Each round is initialized from scratch; no warm starts across rounds. Global-round epoch selection uses equal-dataset mean over active heldout folds, one shared checkpoint per round."
+}

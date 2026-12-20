@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "least-st"
+version = "0.1.0"
+description = "LEAST: spatial gene expression prediction from frozen histology features"
+license = {file = "LICENSE"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch==2.6.0", "numpy==1.26.4", "scipy==1.15.2", "h5py==3.15.1"]
+
+[project.optional-dependencies]
+preprocess = ["torchvision==0.21.0", "timm==1.0.25", "huggingface-hub>=0.34,<2", "Pillow==12.1.1"]
+
+[tool.setuptools.packages.find]
+include = ["stmodel*", "baselines*"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.setuptools.package-data]
+baselines = ["LICENSE.BLEEP", "README.md"]
